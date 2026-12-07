@@ -1,2 +1,3 @@
 # AI-TE603
-Tugas Mata Kuliah Kecerdasan Buatan
+TUGAS BESAR mata Kuliah Kecerdasan Buatan
+Smart Agriculture
